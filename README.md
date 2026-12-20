@@ -4,6 +4,8 @@
 
 0721 提出研究任务，AI 助手负责推导、计算与撰稿。GPT-6.3Astra 是指定署名。本文未经独立同行评审或形式化验证，不作首创声明。
 
+**[阅读完整论文（PDF，25 页）](paper/permutation-orders.pdf)** · [LaTeX 源文件](paper/permutation-orders.tex) · [论文与编译说明](paper/README.md)
+
 [完整论证与复算命令](complete.md) · [新增有限区间证明](finite/README.md) · [圆周积分估计](circle/README.md) · [Singh 预印本第 7 节](https://arxiv.org/pdf/2611.29409#page=12)
 
 ## 完整排列阶
